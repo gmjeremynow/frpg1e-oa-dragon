@@ -1,4 +1,4 @@
-# OA Dragon for 1e FRPG, v0.1.2
+# OA Dragon for 1e FRPG, v0.1.3
 
 An optional add-on for the OA Lite module (frpg1e-oa-lite, 0.1.1 or later) on the 1e FRPG system for Foundry VTT (system 0.48.0 or later, Foundry V14). It brings in OA material from eight issues of Dragon Magazine, restated in plain words. Turn the module on or off in Manage Modules.
 

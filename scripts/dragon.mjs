@@ -18,7 +18,7 @@ Hooks.once("frpg1e.init", api => {
   if (FULL_OA()) { OFF = "OA Dragon works with OA Lite, and OA Lite stays off while the full OA module is active. Turn the full OA module off in Manage Modules."; return; }
   if (!api.registerSpellList) { OFF = "OA Dragon needs 1e FRPG 0.48.0 or later."; return; }
   API = api;
-  api.registerSpellList("geisya", "Geisya (Dragon #121)");
+  api.registerSpellList("geisya", "Geisya");
   api.registerProficiencyGroup("oaDragon", "Dragon (OA)");
   for (const [k, t] of Object.entries(SPELLS)) api.registerSpellProgression(k, t);
   for (const [k, d] of Object.entries(CLASSES)) api.registerClass(k, d);
@@ -83,7 +83,7 @@ function boxHTML(actor) {
     const d = def.dragon ?? {};
     const req = Object.entries(d.min ?? {}).map(([k, v]) => `${k.toUpperCase()} ${v}`).join(", ");
     const lines = dragonFeatures(c.key, c.level, s);
-    return `<div class="box oa-dragon"><h3 class="box-title">${esc(def.label)} ${c.level}</h3>
+    return `<div class="box oa-dragon"><h3 class="box-title">${esc(def.label)} ${c.level} <span class="hint">(${esc(def.source)})</span></h3>
       ${lines.map(l => `<p>${esc(l.text)} <span class="hint">(${esc(def.source)} p.${l.page})</span></p>`).join("")}
       ${profText(def, c.level)}
       <p class="hint">Minimums: ${esc(req)}. Alignment: ${esc(d.align)}. Races: ${esc(d.races)}. No experience bonus. ${esc(d.note ?? "")} See the class in the OA Dragon Journals.</p></div>`;

@@ -25,7 +25,7 @@ const WIECK_ABIL = [[1, "Strike 1: Iron Fist"], [2, "+1 armor class"], [3, "Lock
 
 export const CLASSES = {
   genin: {
-    label: "Genin (Dragon #121)", hitDie: 6, firstDice: 1, maxHD: 10, afterHP: 1, matrix: "thief", save: "thief", fighterCon: false,
+    label: "Genin", oa: true, hitDie: 6, firstDice: 1, maxHD: 10, afterHP: 1, matrix: "thief", save: "thief", fighterCon: false,
     nonProf: -4, source: "Dragon #121", page: 42,
     xp: [0, 2501, 5001, 10001, 18001, 36001, 75001, 130001, 230001, 400001, 650001, 1000001], xpStep: 300000,
     backstab: level => at(NINJA_CAP, level)[10],
@@ -34,7 +34,7 @@ export const CLASSES = {
       note: "The article gives no nonproficiency penalty; the ninja's (-4) is used." }
   },
   geisya: {
-    label: "Geisya (Dragon #121)", hitDie: 4, firstDice: 1, maxHD: 6, afterHP: 1, matrix: "magicuser", save: "magicuser", fighterCon: false,
+    label: "Geisya", oa: true, hitDie: 4, firstDice: 1, maxHD: 6, afterHP: 1, matrix: "magicuser", save: "magicuser", fighterCon: false,
     nonProf: -6, source: "Dragon #121", page: 38,
     xp: [0, 2101, 4201, 6301, 9401, 13601, 20101, 40101, 190101], xpStep: 250000,
     titles: ["Maiko", "Student Geisya", "Student Geisya", "Student Geisya", "Student Geisya", "Geisya", "Geisya", "Geisya", "Geisha"],
@@ -43,7 +43,7 @@ export const CLASSES = {
       note: "250,000 xp per level after 9th (the article says \"beyond the 7th\" though its table runs to 9th)." }
   },
   sumotoriWieck: {
-    label: "Sumotori (Wieck, Dragon #157)", hitDie: 12, firstDice: 1, maxHD: 9, afterHP: 0, matrix: "fighter", save: "fighter", fighterCon: true, exceptionalStr: true,
+    label: "Sumotori (Wieck)", oa: true, hitDie: 12, firstDice: 1, maxHD: 9, afterHP: 0, matrix: "fighter", save: "fighter", fighterCon: true, exceptionalStr: true,
     nonProf: -2, source: "Dragon #157", page: 37,
     xp: [0, 3001, 6001, 12001, 20001, 40001, 80001, 160001, 320001, 500001, 800001, 1100001], xpStep: 300000,
     acBonus: level => (level >= 2 ? 1 : 0) + (level >= 7 ? 1 : 0) + (level >= 9 ? 1 : 0),
@@ -51,7 +51,7 @@ export const CLASSES = {
       note: "Uses no weapons, so nonproficiency doesn't arise; a bushi subclass, so fighter constitution and exceptional strength apply (the module's reading)." }
   },
   sumotoriCarpenter: {
-    label: "Sumotori (Carpenter, Dragon #157)", hitDie: 10, firstDice: 1, maxHD: 8, afterHP: 0, maxLevel: 8, matrix: "cleric", save: "fighter", fighterCon: true, exceptionalStr: true,
+    label: "Sumotori (Carpenter)", oa: true, hitDie: 10, firstDice: 1, maxHD: 8, afterHP: 0, maxLevel: 8, matrix: "cleric", save: "fighter", fighterCon: true, exceptionalStr: true,
     nonProf: -3, source: "Dragon #157", page: 34,
     xp: [0, 4501, 9001, 18001, 40001, 100001, 250001, 600001],
     naturalAC: level => at(CARP_CAP, level)[0],
@@ -60,7 +60,7 @@ export const CLASSES = {
   }
 };
 CLASSES.piaoShih = {
-  label: "Piao Shih (Dragon #164)", hitDie: 8, firstDice: 1, maxHD: 11, afterHP: 2, matrix: "fighter", save: "fighter", fighterCon: true,
+  label: "Piao Shih", oa: true, hitDie: 8, firstDice: 1, maxHD: 11, afterHP: 2, matrix: "fighter", save: "fighter", fighterCon: true,
   nonProf: -2, source: "Dragon #164", page: 26,
   xp: [0, 2001, 4001, 8001, 16001, 32001, 64001, 128001, 250001, 500001, 750001, 1000001, 1250001, 1500001, 1750001, 2000001, 2250001], xpStep: 250000,
   titles: ["Lookout", "Sentry", "Outrider", "Escort", "Senior Escort", "Thiefstopper", "Banditslayer", "Wayclearer", "Troopleader", "Marchleader",
